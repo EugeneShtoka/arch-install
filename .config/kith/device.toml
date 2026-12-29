@@ -37,6 +37,7 @@ linkedin = "periwinkle"
 google_messages = "coral"
 
 [notifications]
+enabled = true
 desktop = true
 
 [keys.spell]
@@ -113,6 +114,6 @@ name = "meet"
 output = "send"
 
 [[bridge]]
-name      = "elitedesk"
+name = "elitedesk"
 addresses = ["100.64.0.5:7443"]
-id        = "PHZK-VN7K-YFO5-LFJ3-YLI6-JVBH-CA3X-3ITM-UBIV-OZHA-65WR-7JZP-54EA"
+id = "PHZK-VN7K-YFO5-LFJ3-YLI6-JVBH-CA3X-3ITM-UBIV-OZHA-65WR-7JZP-54EA"
