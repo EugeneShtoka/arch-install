@@ -8,6 +8,7 @@ alias cs-push=$SCRIPTS_PATH/custom-scripts-push.sh
 
 alias reader=$SCRIPTS_PATH/book-read.sh
 
+alias kith="$SCRIPTS_PATH/kith-update.sh; $HOME/.local/bin/kith"
 alias kith-gio=$SCRIPTS_PATH/kith-gio.sh
 
 alias play-list=$SCRIPTS_PATH/music-play-list.sh
